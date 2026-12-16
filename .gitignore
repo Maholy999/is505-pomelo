@@ -7,5 +7,6 @@ dist/
 *.local
 .data/
 *.sqlite*
+tmp/
 supabase/.temp/
 supabase/.branches/

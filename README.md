@@ -14,3 +14,7 @@ La configuración del servidor requiere SUPABASE_URL y SUPABASE_PUBLISHABLE_KEY,
 GET y PUT en /api/workspace consultan y guardan datos a través de la API de Supabase. El servidor valida las reglas de cada aplicación y envía una clave de espacio derivada de una cookie aleatoria. PostgreSQL aplica el control de acceso por filas, verifica las relaciones entre tablas y usa una revisión para evitar sobrescrituras. Cada navegador conserva su propio espacio. Prueba el guardado y la lectura desde el mismo navegador y dirección.
 
 Usa únicamente datos ficticios. La separación de las sesiones de demostración no sustituye la autenticación de usuarios de un servicio real.
+
+## Verificación del ciclo
+
+Cada cambio enviado a la rama `examen` ejecuta instalación, pruebas y compilación en GitHub Actions. Solo cuando esos pasos terminan correctamente se publica la versión de producción en Vercel.

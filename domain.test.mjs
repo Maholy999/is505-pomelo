@@ -8,6 +8,6 @@ test('Una sesión debe pertenecer a un proyecto existente', () => {
 
   assert.equal(
     validate(data),
-    'La sesión requiere un proyecto, una fecha y una duración válida.'
+    'Este texto es incorrecto a propósito para demostrar el bloqueo de CI.'
   )
 })
